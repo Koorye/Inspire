@@ -1,26 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" integrity="sha384-5TcZemv2l/9On385z///+d7MSYlvIEw9FuZTIdZ14vJLqWphw7e7ZPuOiCHJcFCP" crossorigin="anonymous">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
-    <!-- The loading of KaTeX is deferred to speed up page rendering -->
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js" integrity="sha384-cMkvdD8LoxVzGF/RPUKAcvmm49FQ0oxwDF3BGKtDXcEc+T1b2N+teh/OJfpU0jr6" crossorigin="anonymous"></script>
+    <title>InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning</title>
+    <meta
+      name="description"
+      content="InSpire is a plugin for vision-language-action models that boosts spatial reasoning by asking where the target is relative to the robot and aligning the answer with the action. ICRA 2026."
+    />
+    <meta
+      name="keywords"
+      content="InSpire, vision-language-action models, VLA, spatial reasoning, robotic manipulation, prompt tuning, miniVLA, pi0-FAST, LIBERO, CALVIN, ICRA 2026"
+    />
+    <meta
+      name="author"
+      content="Ji Zhang, Shihan Wu, Xu Luo, Hao Wu, Lianli Gao, Heng Tao Shen, Jingkuan Song"
+    />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="canonical" href="https://koorye.github.io/Inspire/" />
+    <link rel="alternate" hreflang="en" href="https://koorye.github.io/Inspire/" />
+    <link rel="alternate" type="application/pdf" href="https://arxiv.org/pdf/2505.13888" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="./sitemap.xml" />
 
-    <!-- To automatically render math in text elements, include the auto-render extension: -->
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js" integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh" crossorigin="anonymous"
-        onload="renderMathInElement(document.body);"></script>
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="InSpire · Intrinsic Spatial Reasoning" />
+    <meta property="og:title" content="InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning" />
+    <meta
+      property="og:description"
+      content="A plugin that adds intrinsic spatial reasoning to vision-language-action models. ICRA 2026."
+    />
+    <meta property="og:url" content="https://koorye.github.io/Inspire/" />
+    <meta property="og:image" content="https://koorye.github.io/Inspire/og-cover.jpg" />
+    <meta property="og:image:secure_url" content="https://koorye.github.io/Inspire/og-cover.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning — ICRA 2026" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="article:published_time" content="2026-02-01T00:00:00+00:00" />
+    <meta property="article:author" content="Ji Zhang" />
+    <meta property="article:author" content="Shihan Wu" />
+    <meta property="article:author" content="Xu Luo" />
+    <meta property="article:author" content="Hao Wu" />
+    <meta property="article:author" content="Lianli Gao" />
+    <meta property="article:author" content="Heng Tao Shen" />
+    <meta property="article:author" content="Jingkuan Song" />
+    <meta property="article:tag" content="Vision-language-action models" />
+    <meta property="article:tag" content="Spatial reasoning" />
+    <meta property="article:tag" content="Robot manipulation" />
 
-    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@3.5.2/animate.min.css"> -->
-    
-    <link href="https://fonts.googleapis.com/css2?family=Google+Sans&family=Inter:wght@400;500;600;700&family=Noto+Sans&display=swap" rel="stylesheet">
-    
-    <meta charset="UTF-8">
-    <meta name="keywords" content="InSpire, Vision-Language-Action, Spatial Reasoning">
-    <meta name="description" content="InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inspire</title>
-    <script type="module" crossorigin src="/Inspire/assets/index-bdd928a4.js"></script>
-    <link rel="stylesheet" href="/Inspire/assets/index-e8a9dd4d.css">
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning" />
+    <meta name="twitter:description" content="A plugin that adds intrinsic spatial reasoning to vision-language-action models. ICRA 2026." />
+    <meta name="twitter:image" content="https://koorye.github.io/Inspire/og-cover.jpg" />
+    <meta name="twitter:image:alt" content="InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning — ICRA 2026" />
+
+    <meta name="citation_title" content="InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning" />
+    <meta name="citation_author" content="Zhang, Ji" />
+    <meta name="citation_author" content="Wu, Shihan" />
+    <meta name="citation_author" content="Luo, Xu" />
+    <meta name="citation_author" content="Wu, Hao" />
+    <meta name="citation_author" content="Gao, Lianli" />
+    <meta name="citation_author" content="Shen, Heng Tao" />
+    <meta name="citation_author" content="Song, Jingkuan" />
+    <meta name="citation_publication_date" content="2026/02/01" />
+    <meta name="citation_conference_title" content="International Conference on Robotics and Automation" />
+    <meta name="citation_arxiv_id" content="2505.13888" />
+    <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2505.13888" />
+    <meta
+      name="citation_keywords"
+      content="InSpire; vision-language-action models; spatial reasoning; robot manipulation; ICRA 2026"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ScholarlyArticle",
+        "@id": "https://koorye.github.io/Inspire/#paper",
+        "headline": "InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning",
+        "name": "InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning",
+        "description": "InSpire is a plugin for vision-language-action models that boosts spatial reasoning by asking where the target is relative to the robot and aligning the answer with the action.",
+        "url": "https://koorye.github.io/Inspire/",
+        "mainEntityOfPage": "https://koorye.github.io/Inspire/",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://koorye.github.io/Inspire/og-cover.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "datePublished": "2026-02-01",
+        "inLanguage": "en",
+        "identifier": "arXiv:2505.13888",
+        "author": [
+          { "@type": "Person", "name": "Ji Zhang" },
+          { "@type": "Person", "name": "Shihan Wu" },
+          { "@type": "Person", "name": "Xu Luo" },
+          { "@type": "Person", "name": "Hao Wu" },
+          { "@type": "Person", "name": "Lianli Gao" },
+          { "@type": "Person", "name": "Heng Tao Shen" },
+          { "@type": "Person", "name": "Jingkuan Song" }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "International Conference on Robotics and Automation (ICRA)"
+        },
+        "isPartOf": {
+          "@type": "PublicationIssue",
+          "name": "International Conference on Robotics and Automation (ICRA 2026)"
+        },
+        "about": [
+          "Vision-language-action models",
+          "Spatial reasoning",
+          "Robot manipulation"
+        ],
+        "keywords": [
+          "InSpire",
+          "vision-language-action models",
+          "spatial reasoning",
+          "LIBERO",
+          "CALVIN",
+          "ICRA 2026"
+        ],
+        "sameAs": [
+          "https://arxiv.org/abs/2505.13888",
+          "https://github.com/Koorye/Inspire"
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css"
+      integrity="sha384-5TcZemv2l/9On385z///+d7MSYlvIEw9FuZTIdZ14vJLqWphw7e7ZPuOiCHJcFCP"
+      crossorigin="anonymous"
+    />
+    <script type="module" crossorigin src="/Inspire/assets/index-805e0741.js"></script>
+    <link rel="stylesheet" href="/Inspire/assets/index-42f042da.css">
   </head>
   <body>
     <div id="app"></div>
