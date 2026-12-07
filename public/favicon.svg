@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="InSpire">
+  <rect width="64" height="64" rx="12" fill="#1f5f96"/>
+  <path d="M26 16h12v5h-3.2v22H38v5H26v-5h3.2V21H26z" fill="#fff"/>
+</svg>

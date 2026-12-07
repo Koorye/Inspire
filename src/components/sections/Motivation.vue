@@ -1,29 +1,41 @@
 <script setup>
-import motivation from '../mds/motivation.mdx';
+import motivation from '../mds/motivation.mdx'
+import SectionHead from '../SectionHead.vue'
+
+const base = import.meta.env.BASE_URL
 </script>
 
 <template>
-  <div v-animate-onscroll="'animated fadeInUp'">
+  <section id="motivation" class="sec">
+    <SectionHead
+      index="04"
+      kicker="Motivation"
+      title="Spatial reasoning is the missing cue"
+      lede="VLAs map observations straight to actions, so they can learn a shortcut that does not survive a change of scene."
+    />
 
-    <el-row justify="center">
-        <el-col :xs="28" :sm="24" :md="20" :lg="16" :xl="12">
-          <h1 class="title">Motivation</h1>
-          <el-image src="./motivation.png" class="caption-img" fit="cover" />
-          <motivation class="caption-text" />
-        </el-col>
-    </el-row>
+    <figure class="fig">
+      <div class="fig__frame">
+        <img
+          :src="base + 'motivation.webp'"
+          alt="Spurious correlations in VLA policies and the InSpire idea"
+          width="1347"
+          height="610"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <figcaption class="fig__cap">
+        <span class="fig__label">Fig. 02</span>
+        <span class="fig__text">
+          Direct observation-to-action mapping versus the spatial-reasoning bridge that InSpire
+          adds between the instruction and the action.
+        </span>
+      </figcaption>
+    </figure>
 
-  </div>
+    <div class="prose">
+      <motivation />
+    </div>
+  </section>
 </template>
-
-<style scoped>
-
-.title {
-  margin-bottom: 20px;
-}
-
-.caption-text {
-    margin: 20px 0;
-}
-
-</style>
