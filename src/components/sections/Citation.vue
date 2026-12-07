@@ -50,7 +50,7 @@ const copy = async () => {
 
     <div class="cite">
       <div class="cite__bar">
-        <span class="cite__file">pcd.bib</span>
+        <span class="cite__file">inspire.bib</span>
         <button class="cite__copy" type="button" @click="copy">
           <svg v-if="!copied" viewBox="0 0 16 16" aria-hidden="true">
             <rect x="5.5" y="5.5" width="8" height="8" rx="1" fill="none" stroke="currentColor"

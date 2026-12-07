@@ -124,7 +124,7 @@ const base = import.meta.env.BASE_URL
         <p>
           <strong>Two backbones, one plugin.</strong> InSpire improves both miniVLA-VQ and π₀-FAST
           on LIBERO, with the largest gains on unseen tasks (+10%) while still lifting seen tasks
-          (+6.2%). The backbone, training data and budget stay unchanged.
+          (+6.2%). The backbone and the training data stay unchanged.
         </p>
         <p>
           <strong>Beyond one benchmark.</strong> The same intervention carries to CALVIN ABC→D and
