@@ -42,7 +42,7 @@ const copy = async () => {
 <template>
   <section id="citation" class="sec">
     <SectionHead
-      index="07"
+      index="08"
       kicker="Citation"
       title="BibTeX"
       lede="If InSpire is useful in your work, please cite the ICRA 2026 paper."

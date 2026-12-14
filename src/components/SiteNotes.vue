@@ -99,6 +99,20 @@ const notes = {
       gloss: 'Seen tasks were in the training distribution; unseen tasks change objects, goals or spatial relations.',
     },
   ],
+  checkpoints: [
+    {
+      term: 'Checkpoint',
+      gloss: 'The trained policy weights of one run, released as a tree of parameters on Hugging Face.',
+    },
+    {
+      term: 'LIBERO-90',
+      gloss: 'The 90-task LIBERO split the released InSpire models were trained on.',
+    },
+    {
+      term: 'Union-4',
+      gloss: 'One model trained across LIBERO-10, Goal, Object and Spatial instead of Long-10 alone.',
+    },
+  ],
   citation: [
     {
       term: 'BibTeX',

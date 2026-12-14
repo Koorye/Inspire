@@ -17,4 +17,10 @@ export const PAPER_ACTIONS = [
     primary: false,
     icon: 'code',
   },
+  {
+    name: 'Models',
+    href: 'https://huggingface.co/koorye',
+    primary: false,
+    icon: 'models',
+  },
 ]

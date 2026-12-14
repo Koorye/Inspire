@@ -138,6 +138,11 @@ const stats = [
             <path d="M4 1.8h5l3 3v9.4H4zM9 1.8v3h3" fill="none" stroke="currentColor"
               stroke-width="1.4" stroke-linejoin="round" />
           </svg>
+          <svg v-else-if="action.icon === 'models'" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M8 2.4v6.2M5.2 6 8 8.8 10.8 6M3 11.4v1.6h10v-1.6" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
           <svg v-else viewBox="0 0 16 16" aria-hidden="true">
             <path d="M6 4 2.5 8 6 12M10 4l3.5 4-3.5 4" fill="none" stroke="currentColor"
               stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
