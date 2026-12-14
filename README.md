@@ -93,9 +93,9 @@ All paired demos, including unseen tasks, are on the [project page](https://koor
 
 | Model | Dataset | Checkpoint |
 |---|---|---|
-| MiniVLA | LIBERO-90 | [Download](https://huggingface.co/InspireVLA/minivla-libero-90) |
-| InSpireVLA | LIBERO-90 | [Download](https://huggingface.co/InspireVLA/minivla-inspire-libero-90) |
-| InSpireVLA | LIBERO-10 + Goal + Object + Spatial | [Download](https://huggingface.co/InspireVLA/minivla-inspire-libero-union4) |
+| MiniVLA | LIBERO-90 | [Download](https://huggingface.co/koorye/minivla-libero-90) |
+| InSpireVLA | LIBERO-90 | [Download](https://huggingface.co/koorye/minivla-inspire-libero-90) |
+| InSpireVLA | LIBERO-10 + Goal + Object + Spatial | [Download](https://huggingface.co/koorye/minivla-inspire-libero-union4) |
 
 ## Quick start
 

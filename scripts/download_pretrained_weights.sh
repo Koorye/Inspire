@@ -23,14 +23,14 @@ cd ~/.cache/huggingface/hub
 huggingface_cache_dir=$(pwd)
 cd $current_dir
 
-huggingface-cli download InspireVLA/minivla-libero-90
+huggingface-cli download koorye/minivla-libero-90
 if [ ! -d "minivla-libero-90" ]; then
-    ln -s ${huggingface_cache_dir}/models--InspireVLA--minivla-libero-90/snapshots/701f0245ae413beba3ebe35dc5e0057fdeb33bb2 ${current_dir}/minivla-libero-90
+    ln -s ${huggingface_cache_dir}/models--koorye--minivla-libero-90/snapshots/7f1d9c4d90a3e2edd0075c8e3075acdd60890f6b ${current_dir}/minivla-libero-90
 fi
 
-huggingface-cli download InspireVLA/minivla-inspire-libero-90
+huggingface-cli download koorye/minivla-inspire-libero-90
 if [ ! -d "minivla-inspire-libero-90" ]; then
-    ln -s ${huggingface_cache_dir}/models--InspireVLA--minivla-inspire-libero-90/snapshots/b87707dd847b9361e267ee8ee2dbb98e852e13c1 ${current_dir}/minivla-inspire-libero-90
+    ln -s ${huggingface_cache_dir}/models--koorye--minivla-inspire-libero-90/snapshots/f3704e8aed8db61763709288844e42b5b204eb99 ${current_dir}/minivla-inspire-libero-90
 fi
 
 cd ..
